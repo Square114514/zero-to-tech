@@ -10,10 +10,19 @@ app.add_middleware(
     allow_methods=["GET", "POST"],
 )
 
-
 profile = {
-    "heroTitle": "floptropica",
+    "heroTitle": "Floptropica💅",
     "heroSubtitle": "smack my ass like a drum",
+    "featuredWork": {
+        "kicker": "Song",
+        "title": "橘子酸",
+        "copy": "感情像橘瓣，吃到嘴巴酸",
+        "linkLabel": "吸入",
+    },
+    "identity": {
+        "motto": "唱歌跳舞我们一起到天亮",
+        "learning": "醉在这一地野花香",
+    },
 }
 
 
