@@ -1,4 +1,14 @@
-## frontend
+# Zero 2 Tech
+
+全栈初体验
+
+## 技术栈
+
+React + FastAPI + SQLite
+
+## 启动方式
+
+### frontend
 
 ```bash
 pnpm i
@@ -10,8 +20,7 @@ pnpm build
 pnpm preview
 ```
 
-
-## backend
+### backend
 ```bash
 cd backend
 source .venv/bin/activate

@@ -10,6 +10,9 @@ backend/.venv/
 __pycache__/
 *.py[cod]
 
+#data
+backend/*.db
+
 # production
 build/
 dist/
