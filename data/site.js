@@ -9,9 +9,9 @@ export const home = {
   heroTitle: "Floptropica💅",
   heroSubtitle: "Cupcakke, Jiafei, ...",
   featuredWork: {
-    kicker: "作品",
-    title: "美丽的果园",
-    copy: "拼音和情绪，挖掘中文里的细节",
+    kicker: "Song",
+    title: "橘子酸",
+    copy: "感情像橘瓣，吃到嘴巴酸",
     linkLabel: "吸入",
   },
   identity: {
@@ -21,6 +21,6 @@ export const home = {
 };
 
 export const textLab = {
-  heroTitle: "美丽的果园",
-  heroSubtitle: "拼音和情绪，挖掘中文里的细节",
+  heroTitle: "橘子酸",
+  heroSubtitle: "感情像橘瓣，吃到嘴巴酸",
 };

@@ -11,10 +11,10 @@ export default function ResultCard({ result, onOpenHistory }) {
 
   const original = result
     ? result.text
-    : "今天的风很轻，适合把脑海里的想法慢慢写下来。";
-  const pinyin = result ? result.pinyin : "jīn tiān de fēng hěn qīng …";
-  const score = result ? result.score : 0.86;
-  const label = result ? result.label : "偏积极";
+    : "我以为门外有人，但我打开门，发现门外没有人，这难道不是抑郁症吗？";
+  const pinyin = result ? result.pinyin : "wǒ yǐ wéi mén wài yǒu rén …";
+  const score = result ? result.score : 0.36;
+  const label = result ? result.label : "done";
 
   useEffect(() => {
     // 卡片自己淡入：.card 默认 opacity:0，这张卡负责把自己显出来
@@ -32,7 +32,10 @@ export default function ResultCard({ result, onOpenHistory }) {
   }, []);
 
   return (
-    <article ref={cardRef} className="panel panel-half lab-panel result-panel card">
+    <article
+      ref={cardRef}
+      className="panel panel-half lab-panel result-panel card"
+    >
       <div className="panel-heading panel-heading-row">
         <div>
           <p className="section-kicker">结果区</p>
@@ -55,7 +58,9 @@ export default function ResultCard({ result, onOpenHistory }) {
         <div className="result-grid">
           <div className="result-badge">
             <span>情感分数</span>
-            <strong data-score ref={scoreRef}>{score}</strong>
+            <strong data-score ref={scoreRef}>
+              {score}
+            </strong>
           </div>
           <div className="result-badge">
             <span>情感判断</span>

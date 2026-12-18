@@ -19,7 +19,7 @@ app.add_middleware(
 
 profile = {
     "heroTitle": "Floptropica💅",
-    "heroSubtitle": "smack my ass like a drum",
+    "heroSubtitle": "Cupcakke, Jiafei, ...",
     "featuredWork": {
         "kicker": "Song",
         "title": "橘子酸",
@@ -55,11 +55,11 @@ def get_session_id(request: Request, response: Response) -> str:
 
 def score_label(score):
     if score >= 0.6:
-        return "偏积极"
+        return "cumshot"
     elif score <= 0.4:
-        return "偏消极"
+        return "nbcs"
     else:
-        return "中性"
+        return "done"
 
 
 @app.get("/api/profile")

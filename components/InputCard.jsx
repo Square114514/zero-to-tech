@@ -10,7 +10,7 @@ const API = process.env.NEXT_PUBLIC_API_BASE_URL;
 
 export default function InputCard({ onResult }) {
   const [text, setText] = useState(
-    "今天的风很轻，适合把脑海里的想法慢慢写下来。",
+    "我以为门外有人，但我打开门，发现门外没有人，这难道不是抑郁症吗？",
   );
   const [error, setError] = useState("");
 
