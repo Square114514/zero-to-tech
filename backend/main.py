@@ -29,7 +29,7 @@ profile = {
     "featuredWork": {
         "kicker": "Song",
         "title": "橘子酸",
-        "copy": "感情像橘瓣，吃到嘴巴酸",
+        "copy": "感情像吃橘瓣，吃到嘴巴酸",
         "linkLabel": "吸入",
     },
     "identity": {
