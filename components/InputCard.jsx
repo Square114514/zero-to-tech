@@ -59,7 +59,7 @@ export default function InputCard({ onResult }) {
           type="button"
           onClick={handleAnalyze}
         >
-          开始分析
+          分析员进来吧
         </button>
       </form>
     </article>
