@@ -1,0 +1,39 @@
+name: 发布 textlab
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-26.04
+    steps:
+      - name: 取出提交的代码
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: 准备 Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+
+      - name: 安装 pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: '12.3.4'
+
+      - name: 安装前端依赖
+        run: pnpm ci
+
+      - name: 构建并检查页面
+        env:
+          NEXT_PUBLIC_API_BASE_URL: ""
+        run: |
+          pnpm build
+          test -s out/index.html
+          test -s out/text-lab.html
+          ls -lh out/index.html out/text-lab.html
